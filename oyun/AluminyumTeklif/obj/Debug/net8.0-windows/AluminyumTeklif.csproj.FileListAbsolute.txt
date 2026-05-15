@@ -1,0 +1,14 @@
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\bin\Debug\net8.0-windows\AluminyumTeklif.exe
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\bin\Debug\net8.0-windows\AluminyumTeklif.deps.json
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\bin\Debug\net8.0-windows\AluminyumTeklif.runtimeconfig.json
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\bin\Debug\net8.0-windows\AluminyumTeklif.dll
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\bin\Debug\net8.0-windows\AluminyumTeklif.pdb
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\AluminyumTeklif.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\AluminyumTeklif.AssemblyInfoInputs.cache
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\AluminyumTeklif.AssemblyInfo.cs
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\AluminyumTeklif.csproj.CoreCompileInputs.cache
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\AluminyumTeklif.dll
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\refint\AluminyumTeklif.dll
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\AluminyumTeklif.pdb
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\AluminyumTeklif.genruntimeconfig.cache
+C:\Users\TURAN\OneDrive\Masaüstü\Yeni klasör\foto\oyun\AluminyumTeklif\obj\Debug\net8.0-windows\ref\AluminyumTeklif.dll

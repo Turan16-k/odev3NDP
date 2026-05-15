@@ -1,0 +1,85 @@
+[
+  {
+    "TeklifNo": 1,
+    "FirmaAdi": "ABC \u0130n\u015Faat A.\u015E.",
+    "ProjeAdi": "Merkez Ofis K\u0131\u015F Bah\u00E7esi",
+    "OlusturmaTarihi": "2026-05-15T10:30:00",
+    "Kalemler": [
+      {
+        "MalzemeId": 1,
+        "MalzemeAdi": "40x40 Kutu Profil",
+        "Birim": "Metre",
+        "BirimFiyat": 150.00,
+        "Miktar": 120,
+        "ToplamFiyat": 18000.00
+      },
+      {
+        "MalzemeId": 2,
+        "MalzemeAdi": "8 mm \u015Eeffaf Cam",
+        "Birim": "m2",
+        "BirimFiyat": 450.00,
+        "Miktar": 25,
+        "ToplamFiyat": 11250.00
+      },
+      {
+        "MalzemeId": 3,
+        "MalzemeAdi": "Siyah \u00C7ekomastik",
+        "Birim": "Adet",
+        "BirimFiyat": 85.00,
+        "Miktar": 10,
+        "ToplamFiyat": 850.00
+      }
+    ],
+    "ToplamFiyat": 30100.00
+  },
+  {
+    "TeklifNo": 2,
+    "FirmaAdi": "\u00D6rnek Mimarl\u0131k",
+    "ProjeAdi": "Villa Teras Kapatma",
+    "OlusturmaTarihi": "2026-05-14T14:15:00",
+    "Kalemler": [
+      {
+        "MalzemeId": 5,
+        "MalzemeAdi": "60x60 L K\u00F6\u015Febent",
+        "Birim": "Metre",
+        "BirimFiyat": 110.00,
+        "Miktar": 40,
+        "ToplamFiyat": 4400.00
+      },
+      {
+        "MalzemeId": 6,
+        "MalzemeAdi": "4 mm Is\u0131cam",
+        "Birim": "m2",
+        "BirimFiyat": 750.00,
+        "Miktar": 15,
+        "ToplamFiyat": 11250.00
+      },
+      {
+        "MalzemeId": 8,
+        "MalzemeAdi": "Poli\u00FCretan K\u00F6p\u00FCk",
+        "Birim": "Adet",
+        "BirimFiyat": 120.00,
+        "Miktar": 5,
+        "ToplamFiyat": 600.00
+      }
+    ],
+    "ToplamFiyat": 16250.00
+  },
+  {
+    "TeklifNo": 3,
+    "FirmaAdi": "turan",
+    "ProjeAdi": "abc",
+    "OlusturmaTarihi": "2026-05-15T12:13:37.4134398+03:00",
+    "Kalemler": [
+      {
+        "MalzemeId": 6,
+        "MalzemeAdi": "4 mm Is\u0131cam",
+        "Birim": "m2",
+        "BirimFiyat": 750.00,
+        "Miktar": 1200,
+        "ToplamFiyat": 900000.00
+      }
+    ],
+    "ToplamFiyat": 900000.00
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "Id": 1,
+    "MalzemeAdi": "40x40 Kutu Profil",
+    "MalzemeCinsi": "Al\u00FCminyum",
+    "Birim": "Metre",
+    "Fiyat": 150.00,
+    "StokAdedi": 500,
+    "TeminFirma": "Asa\u015F Al\u00FCminyum"
+  },
+  {
+    "Id": 2,
+    "MalzemeAdi": "8 mm \u015Eeffaf Cam",
+    "MalzemeCinsi": "Cam",
+    "Birim": "m2",
+    "Fiyat": 450.00,
+    "StokAdedi": 200,
+    "TeminFirma": "\u015Ei\u015Fecam"
+  },
+  {
+    "Id": 3,
+    "MalzemeAdi": "Siyah \u00C7ekomastik",
+    "MalzemeCinsi": "Silikon",
+    "Birim": "Adet",
+    "Fiyat": 85.00,
+    "StokAdedi": 150,
+    "TeminFirma": "Sika"
+  },
+  {
+    "Id": 4,
+    "MalzemeAdi": "Mente\u015Fe (Geni\u015F)",
+    "MalzemeCinsi": "Aksesuar",
+    "Birim": "Adet",
+    "Fiyat": 45.50,
+    "StokAdedi": 300,
+    "TeminFirma": "Kale Kilit"
+  },
+  {
+    "Id": 5,
+    "MalzemeAdi": "60x60 L K\u00F6\u015Febent",
+    "MalzemeCinsi": "Al\u00FCminyum",
+    "Birim": "Metre",
+    "Fiyat": 110.00,
+    "StokAdedi": 400,
+    "TeminFirma": "Asa\u015F Al\u00FCminyum"
+  },
+  {
+    "Id": 6,
+    "MalzemeAdi": "4 mm Is\u0131cam",
+    "MalzemeCinsi": "Cam",
+    "Birim": "m2",
+    "Fiyat": 750.00,
+    "StokAdedi": 120,
+    "TeminFirma": "\u015Ei\u015Fecam"
+  },
+  {
+    "Id": 7,
+    "MalzemeAdi": "Pencere Kolu",
+    "MalzemeCinsi": "Aksesuar",
+    "Birim": "Adet",
+    "Fiyat": 65.00,
+    "StokAdedi": 250,
+    "TeminFirma": "Kale Kilit"
+  },
+  {
+    "Id": 8,
+    "MalzemeAdi": "Poli\u00FCretan K\u00F6p\u00FCk",
+    "MalzemeCinsi": "Yal\u0131t\u0131m",
+    "Birim": "Adet",
+    "Fiyat": 120.00,
+    "StokAdedi": 80,
+    "TeminFirma": "Soudal"
+  },
+  {
+    "Id": 9,
+    "MalzemeAdi": "vida",
+    "MalzemeCinsi": "\u00E7elik",
+    "Birim": "adet",
+    "Fiyat": 10.00,
+    "StokAdedi": 200,
+    "TeminFirma": "turan a.\u015F."
+  }
+]
